@@ -108,6 +108,8 @@ NotchDeck comes from exactly three places:
 - **Homebrew** — `brew install --cask systemAdmin-ai/notchdeck/notchdeck`
 - **This site** — https://systemAdmin-ai.github.io/NotchDeck/
 
+Reference page with the same list and the verification steps: [Discussions → Official builds](https://github.com/systemAdmin-ai/NotchDeck/discussions/1).
+
 There is no paid, "activated" or "cracked" version: the app is free and MIT-licensed, so
 a crack has nothing to break. If another site offers NotchDeck, it is a repack, and we
 cannot vouch for what was added to it.

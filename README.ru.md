@@ -103,6 +103,8 @@ NotchDeck распространяется ровно из трёх мест:
 - **Homebrew** — `brew install --cask systemAdmin-ai/notchdeck/notchdeck`
 - **Этот сайт** — https://systemAdmin-ai.github.io/NotchDeck/
 
+Эталонная страница с тем же списком и шагами проверки: [Discussions → Официальные сборки](https://github.com/systemAdmin-ai/NotchDeck/discussions/1).
+
 Платной, «активированной» или «взломанной» версии не существует: приложение бесплатное
 и под MIT, ломать в нём нечего. Если NotchDeck предлагает другой сайт — это перепаковка,
 и за её содержимое мы не отвечаем.
